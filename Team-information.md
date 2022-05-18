@@ -1,4 +1,4 @@
-|SERIAL NO.|STUDENT NAME|USN|ROLL NO|MAIL ID|**
+|SERIAL NO.|STUDENT NAME|USN|ROLL NO|MAIL ID|
 |--|--------------------|--------------------|---------------|----------------------------------------|
 |1|GOKUL|01FE21BCS158|1109|01FE21BCS158@kletech.ac.in|
 |2|SHRINIDHI|01FE21BEE011|1146|01FE21BEE011@kletech.ac.in|
